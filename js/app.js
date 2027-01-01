@@ -1844,7 +1844,7 @@
           <div class="card">
             <div class="card-header"><h3 class="card-title">Icono de la App & Instalación</h3></div>
             <div class="card-body" style="display:flex;align-items:center;gap:14px">
-              <img src="./icons/flag-icon.svg" alt="Icono Bandera Dominicana" style="width:68px;height:68px;border-radius:16px;box-shadow:var(--shadow-sm)">
+              <img src="./icons/icon-192.png?v=2" alt="Icono Bandera Dominicana" style="width:68px;height:68px;border-radius:16px;box-shadow:var(--shadow-sm)">
               <div>
                 <div style="font-weight:800;font-size:15px;color:var(--rd-blue)">VentasRD</div>
                 <div style="font-size:12.5px;color:var(--text-muted);margin-bottom:8px">Icono oficial con la bandera de la República Dominicana. Instalable en Android, iPhone y PC.</div>
@@ -2299,7 +2299,7 @@
         <div class="rd-stripe" style="margin-bottom:14px;border-radius:4px"></div>
         <div class="doc-head">
           <div class="doc-brand">
-            <img src="./icons/flag-icon.svg" alt="RD">
+            <img src="./icons/icon-192.png?v=2" alt="RD">
             <div>
               <div style="font-weight:800;font-size:17px;color:var(--rd-blue)">${esc(st.settings.businessName)}</div>
               ${st.settings.slogan ? `<div style="font-size:11.5px;color:var(--text-muted)">${esc(st.settings.slogan)}</div>` : ''}
@@ -2578,7 +2578,7 @@
         <div class="rd-stripe" style="margin-bottom:14px;border-radius:4px"></div>
         <div class="doc-head">
           <div class="doc-brand">
-            <img src="./icons/flag-icon.svg" alt="RD">
+            <img src="./icons/icon-192.png?v=2" alt="RD">
             <div>
               <div style="font-weight:800;font-size:17px;color:var(--rd-blue)">${esc(st.settings.businessName)}</div>
               ${st.settings.slogan ? `<div style="font-size:11.5px;color:var(--text-muted)">${esc(st.settings.slogan)}</div>` : ''}
