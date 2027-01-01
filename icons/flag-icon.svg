@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Icono bandera República Dominicana">
+  <defs>
+    <clipPath id="rounded">
+      <rect width="512" height="512" rx="98" ry="98"/>
+    </clipPath>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <!-- 4 Quadrants of the Dominican Flag -->
+    <rect x="0" y="0" width="256" height="256" fill="#002D62"/>
+    <rect x="256" y="0" width="256" height="256" fill="#CE1126"/>
+    <rect x="0" y="256" width="256" height="256" fill="#CE1126"/>
+    <rect x="256" y="256" width="256" height="256" fill="#002D62"/>
+    <!-- White Center Cross -->
+    <rect x="206" y="0" width="100" height="512" fill="#FFFFFF"/>
+    <rect x="0" y="206" width="512" height="100" fill="#FFFFFF"/>
+    <!-- Subtle Dominican Coat of Arms Emblem -->
+    <circle cx="256" cy="256" r="76" fill="#FFFFFF"/>
+    <!-- Wreath (Palm & Laurel) -->
+    <path d="M214 304 A62 62 0 0 1 214 208" fill="none" stroke="#107C41" stroke-width="13" stroke-linecap="round"/>
+    <path d="M298 304 A62 62 0 0 0 298 208" fill="none" stroke="#107C41" stroke-width="13" stroke-linecap="round"/>
+    <!-- Top & Bottom Ribbons -->
+    <rect x="220" y="186" width="72" height="14" rx="5" fill="#002D62"/>
+    <rect x="222" y="312" width="68" height="14" rx="5" fill="#CE1126"/>
+    <!-- Shield -->
+    <rect x="228" y="226" width="28" height="30" fill="#002D62"/>
+    <rect x="256" y="226" width="28" height="30" fill="#CE1126"/>
+    <rect x="228" y="256" width="28" height="30" fill="#CE1126"/>
+    <rect x="256" y="256" width="28" height="30" fill="#002D62"/>
+    <rect x="250" y="226" width="12" height="60" fill="#FFFFFF"/>
+    <rect x="228" y="250" width="56" height="12" fill="#FFFFFF"/>
+    <rect x="228" y="226" width="56" height="60" rx="4" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <!-- Center Bible / Gold Accent -->
+    <circle cx="256" cy="256" r="9" fill="#DAA520"/>
+    <!-- Subtle App Sheen -->
+    <rect width="512" height="512" fill="url(#sheen)"/>
+  </g>
+  <rect x="5" y="5" width="502" height="502" rx="94" ry="94" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="10"/>
+</svg>
