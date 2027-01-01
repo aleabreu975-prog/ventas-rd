@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#002D62">
+  <meta name="description" content="VentasRD: Sistema de ventas, inventario, cotizaciones, lector de códigos QR y envío por WhatsApp con el icono de la bandera dominicana.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VentasRD">
+  <title>VentasRD — Ventas, Inventario, Cotizaciones y QR</title>
+
+  <!-- Dominican Flag App Icons -->
+  <link rel="icon" type="image/svg+xml" href="./icons/flag-icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Navegación principal">
+      <div class="rd-stripe"></div>
+      <div class="brand-box">
+        <img src="./icons/flag-icon.svg" alt="Bandera de República Dominicana" class="brand-icon" id="sidebar-flag-icon">
+        <div class="brand-text">
+          <h1 id="sidebar-app-name">VentasRD</h1>
+          <p id="sidebar-business-name">Mi Negocio RD</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <button class="sidebar-wa-btn" id="sidebar-daily-wa" title="Enviar resumen del día por WhatsApp">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.38 1.47.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          Resumen por WhatsApp
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <div class="rd-stripe"></div>
+      <header class="topbar">
+        <div class="topbar-left">
+          <img src="./icons/flag-icon.svg" alt="Bandera Dominicana" class="mobile-brand-icon">
+          <div>
+            <h2 id="page-title">Resumen</h2>
+            <p class="topbar-subtitle" id="page-subtitle">Control diario de ventas, inventario y cotizaciones</p>
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <main class="content" id="view-root"></main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Navegación móvil"></nav>
+  </div>
+
+  <!-- Modal Layer -->
+  <div id="modal-root"></div>
+
+  <!-- Toast Layer -->
+  <div class="toast-container" id="toast-root" aria-live="polite"></div>
+
+  <!-- Dedicated Print Container -->
+  <div id="print-root"></div>
+
+  <script src="./js/store.js"></script>
+  <script src="./js/whatsapp.js"></script>
+  <script src="./js/qr.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
